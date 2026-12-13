@@ -187,8 +187,6 @@ class TestUsers:
 
             logger.info(f"Finished Script - {current_function_name}-SUCCESS")
 
-            assert 1==3,"Validation is failed"
-
         except Exception as ex:
             error_msg = f"{current_function_name} - Script is failed due to reason - {str(ex)}"
             logger.exception(error_msg)
